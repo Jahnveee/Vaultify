@@ -13,7 +13,7 @@ It mimics real-world file system operations while visualizing storage usage and 
 ---
 
 ## 📸 Preview
-![Vaultify UI(./preview.png)
+![Vaultify UI](./Vaultify_preview.png)
 
 ---
 
